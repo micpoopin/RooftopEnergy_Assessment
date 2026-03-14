@@ -1,1 +1,0 @@
-return tempStack[-1] #Return the last element we poped
