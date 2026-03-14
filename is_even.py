@@ -5,7 +5,10 @@ num = input("Enter a number: ")
 num = int(num)
 
 #Check if number is even
-if num % 2 == 0:
-    print(f"{num} is an even number.")
-else:
-    print(f"{num} is not an even number.")
+def is_even(a):
+    if num % 2 == 0:
+        return True
+    else:
+        return False
+    
+print(is_even(num))
