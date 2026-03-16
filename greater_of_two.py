@@ -10,6 +10,6 @@ except:
     print("Invalid input!")
 else:
     def calculate_largest_num(a, b):
-        return (a + b + abs(a - b)) // 2 #used floor division (//) to get integer instead of float
+        return (a * (a >= b)) + (b * (b > a))
 
     print(calculate_largest_num(num1, num2))

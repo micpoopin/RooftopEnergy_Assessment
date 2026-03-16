@@ -7,13 +7,13 @@ def floor_division(a, b):
         print("Cant divide by 0")
         return
     
-    #Initiate a factor
-    factor = 0
+    #Initiate a quotient
+    quotient = 0
     while a >= b:
         a -= b
-        factor += 1
+        quotient += 1
 
-    return factor
+    return quotient
 
 def get_remainder(a, b):
     #Check for zero division
